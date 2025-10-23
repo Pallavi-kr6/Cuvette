@@ -5,21 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cuvette - Job Search</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
-<body class="font-sans">
-    <nav class="bg-white shadow-md border-b border-gray-200">
+<body class="font-sans bg-gray-50 text-gray-800">
+    <nav class="bg-white shadow-md border-b border-gray-200 sticky top-0 z-10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between h-16">
                 <div class="flex items-center">
-                    <a href="#" class="flex-shrink-0">
+                    <a href="#" class="flex-shrink-0 transition-transform duration-200 hover:scale-105">
                         <img class="h-8 w-auto" src="logo.svg" alt="Cuvette">
                     </a>
                 </div>
                 <div class="flex items-center">
                     <div class="ml-4 flex items-center">
-                        <div class="flex items-center border border-gray-300 rounded-lg py-1 px-3">
-                            <img class="h-8 w-8 rounded-full" src="user.png" alt="Profile">
-                            <span class="ml-2 text-sm font-medium text-gray-700">Sanchit Mahajan</span>
+                        <div class="flex items-center border border-gray-300 rounded-lg py-1 px-3 hover:bg-gray-50 transition-colors duration-200 cursor-pointer">
+                            <img class="h-8 w-8 rounded-full shadow-sm" src="user.png" alt="Profile">
+                            <span class="ml-2 text-sm font-medium text-gray-700">Pallavi Kumari</span>
                             <svg class="ml-2 h-5 w-5 text-gray-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
                                 <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
                             </svg>
@@ -32,15 +33,16 @@
 
     <div class="flex">
         <!-- Sidebar -->
-        <aside class="w-64 bg-white border-r border-gray-200 h-screen">
-            <nav class="mt-5 px-2">
-                <a href="#" class="group flex items-center px-2 py-2 text-base leading-6 font-medium rounded-md text-blue-600 bg-gray-100">
+        <aside class="w-64 bg-white border-r border-gray-200 h-screen shadow-md transition-all duration-300 sticky top-16">
+            <nav class="mt-5 px-2 space-y-1">
+                <a href="#" class="group flex items-center px-2 py-2 text-base leading-6 font-medium rounded-md text-blue-600 bg-blue-50 relative pl-4">
+                    <div class="absolute left-0 top-1/4 h-1/2 w-1 bg-blue-600 rounded-r"></div>
                     <svg class="mr-4 h-6 w-6 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/>
                     </svg>
                     Fulltime Jobs
                 </a>
-                <a href="#" class="mt-1 group flex items-center px-2 py-2 text-base leading-6 font-medium rounded-md text-gray-600 hover:text-gray-900 hover:bg-gray-50">
+                <a href="#" class="group flex items-center px-2 py-2 text-base leading-6 font-medium rounded-md text-gray-600 hover:text-gray-900 hover:bg-gray-50 transition-all duration-200 transform hover:translate-x-1">
                     <svg class="mr-4 h-6 w-6 text-gray-400 group-hover:text-gray-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-6l-2-2H5a2 2 0 00-2 2z"/>
                     </svg>
@@ -49,7 +51,7 @@
                         New
                     </span>
                 </a>
-                <a href="#" class="mt-1 group flex items-center px-2 py-2 text-base leading-6 font-medium rounded-md text-gray-600 hover:text-gray-900 hover:bg-gray-50">
+                <a href="#" class="group flex items-center px-2 py-2 text-base leading-6 font-medium rounded-md text-gray-600 hover:text-gray-900 hover:bg-gray-50 transition-all duration-200 transform hover:translate-x-1">
                     <svg class="mr-4 h-6 w-6 text-gray-400 group-hover:text-gray-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/>
                     </svg>
@@ -59,11 +61,144 @@
         </aside>
 
         <!-- Main content area -->
-        <main class="flex-1 p-10">
+        <main class="flex-1 p-10 max-w-6xl mx-auto">
             <!-- Your main content goes here -->
-            <h1 class="text-2xl font-semibold">Job Listings</h1>
+            <h1 class="text-2xl font-semibold mb-8 relative inline-block after:absolute after:content-[''] after:left-0 after:bottom-[-8px] after:w-12 after:h-1 after:bg-blue-600 after:rounded">Job Listings</h1>
+            <input type="search" placeholder="search for jobs" name="search" id="search" class="w-full max-w-md px-4 py-3 border border-gray-300 rounded-lg shadow-sm focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-all duration-200 mb-6 outline-none"/>
+            
+            <div class="mt-4" style="width: 350px; margin-right: 0px; margin-left: 750px;">
+                <label for="range-slider" class="block text-sm font-medium text-gray-700">Adjust Range</label>
+                <input type="range" min="0" max="100" value="50" class="w-full h-2 bg-gradient-to-r from-blue-400 to-blue-600 rounded-lg appearance-none cursor-pointer range-slider" id="range">
+                <div class="flex justify-between mt-2 text-sm text-gray-500" id="range-labels">
+                  <p class="relative after:absolute after:left-1/2 after:-translate-x-1/2 after:bottom-[-8px] after:w-0.5 after:h-1 after:bg-gray-300"><span id="num" class="font-medium">3</span>LPA</p>  
+                  <p class="relative after:absolute after:left-1/2 after:-translate-x-1/2 after:bottom-[-8px] after:w-0.5 after:h-1 after:bg-gray-300"><span id="num" class="font-medium">6</span>LPA</p>
+                  <p class="relative after:absolute after:left-1/2 after:-translate-x-1/2 after:bottom-[-8px] after:w-0.5 after:h-1 after:bg-gray-300"><span id="num" class="font-medium">8</span>LPA</p>
+                  <p class="relative after:absolute after:left-1/2 after:-translate-x-1/2 after:bottom-[-8px] after:w-0.5 after:h-1 after:bg-gray-300"><span id="num" class="font-medium">10</span>LPA</p>
+                  <p class="relative after:absolute after:left-1/2 after:-translate-x-1/2 after:bottom-[-8px] after:w-0.5 after:h-1 after:bg-gray-300"><span id="num" class="font-medium">12</span>LPA</p>
+              </div>
+            
+              <br>
+              <br>
+              <div style="display: flex; " class="space-x-4">
+                <div class="flex items-center">
+                  <input type="radio" name="location" id="remote" value="remote" class="w-5 h-5 border-2 border-gray-300 rounded-full appearance-none checked:border-blue-600 relative checked:after:absolute checked:after:top-1/2 checked:after:left-1/2 checked:after:-translate-x-1/2 checked:after:-translate-y-1/2 checked:after:w-2 checked:after:h-2 checked:after:bg-blue-600 checked:after:rounded-full transition-all duration-200"/>
+                  <label for="remote" class="ml-2 text-lg font-semibold">Remote</label>
+                </div>
+                
+                <div class="flex items-center">
+                  <input type="radio" name="location" id="inOffice" value="inOffice" class="w-5 h-5 border-2 border-gray-300 rounded-full appearance-none checked:border-blue-600 relative checked:after:absolute checked:after:top-1/2 checked:after:left-1/2 checked:after:-translate-x-1/2 checked:after:-translate-y-1/2 checked:after:w-2 checked:after:h-2 checked:after:bg-blue-600 checked:after:rounded-full transition-all duration-200"/>
+                  <label for="inOffice" class="ml-2 text-lg font-semibold">In Office</label>
+                </div>
+                
+                <div class="flex items-center">
+                  <input type="radio" name="location" id="Both" value="Both" class="w-5 h-5 border-2 border-gray-300 rounded-full appearance-none checked:border-blue-600 relative checked:after:absolute checked:after:top-1/2 checked:after:left-1/2 checked:after:-translate-x-1/2 checked:after:-translate-y-1/2 checked:after:w-2 checked:after:h-2 checked:after:bg-blue-600 checked:after:rounded-full transition-all duration-200"/>
+                  <label for="Both" class="ml-2 text-lg font-semibold">Both</label>
+                </div>
+              </div>
+              
+              <div class="mt-4">
+                <label for="dropdown" class="block text-sm font-medium text-gray-700" id="dropdown-label">
+                    Experience
+                </label>
+                <select id="dropdown" name="dropdown" class="mt-1 block w-full py-3 px-4 border border-gray-300 bg-white rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-all duration-200 appearance-none bg-no-repeat bg-right pr-10" style="background-image: url('data:image/svg+xml,%3csvg xmlns=%22http://www.w3.org/2000/svg%22 fill=%22none%22 viewBox=%220 0 20 20%22%3e%3cpath stroke=%22%236b7280%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 stroke-width=%221.5%22 d=%22M6 8l4 4 4-4%22/%3e%3c/svg%3e'); background-size: 1.5em;">
+                    <option value="1">1 YEAR</option>
+                    <option value="2">2 YEARS</option>
+                    <option value="4">4 YEARS</option>
+                    <option value="5">5 YEARS</option>
+                    <option value="6">6 YEARS</option>
+                    <option value="7">7 YEARS</option>
+                    <option value="8">8 YEARS</option>
+                    <option value="9">9 YEARS</option>
+                    <option value="10">10 YEARS</option>
+                </select>
+            </div>
+            
+              <div class="mt-4 flex justify-center">
+                <button type="button" class="px-6 py-2.5 bg-blue-600 text-white rounded-lg shadow-md hover:bg-blue-700 hover:-translate-y-0.5 hover:shadow-lg transition-all duration-200" id="ra">Search</button>
+              </div>
+              </div>
+
+            <br>
+           
+            <div class="box"></div>
+            <br>
+            <br>
+            <br>
+            <div class="flex flex-col space-y-8" id="box">
+                <div class="flex flex-col w-1/2 h-auto rounded-xl shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300 bg-white relative" style="border: solid black 1px;">
+                    <div style="margin-top: -16px; margin-left: 500px;" class="absolute top-3 right-3 bg-blue-50 text-blue-600 font-medium text-xs uppercase tracking-wider rounded-md px-3 py-1 border border-blue-100">
+                        in office
+                    </div>
+                    <div class="mt-0 flex justify-between">
+                    <div class="m-2 flex flex-col text-2xl font-bold" id="job">
+                         Full Stack developer
+                        <div class="m-2 flex flex-col text-xl font-semibold text-gray-700">
+                           Clevrr AI | Bangalore,India
+                        </div>
+                    </div>
+                  <div>
+                    <i class="fa-solid fa-share m-2 p-2 hover:bg-gray-100 rounded-full cursor-pointer transition-all duration-200 hover:rotate-12"></i>
+                </div>  
+                  </div>
+                  <div class="flex flex-wrap justify-start gap-2 px-4 py-2">
+                    <div class="bg-gray-100 px-4 py-1.5 rounded-full text-sm font-medium text-gray-700 hover:bg-gray-200 transition-colors duration-200 cursor-default">Azure</div>
+                    <div class="bg-gray-100 px-4 py-1.5 rounded-full text-sm font-medium text-gray-700 hover:bg-gray-200 transition-colors duration-200 cursor-default">Python</div>
+                    <div class="bg-gray-100 px-4 py-1.5 rounded-full text-sm font-medium text-gray-700 hover:bg-gray-200 transition-colors duration-200 cursor-default">Angular</div>
+                    <div class="bg-gray-100 px-4 py-1.5 rounded-full text-sm font-medium text-gray-700 hover:bg-gray-200 transition-colors duration-200 cursor-default">Firebase</div>
+                    <div class="bg-gray-100 px-4 py-1.5 rounded-full text-sm font-medium text-gray-700 hover:bg-gray-200 transition-colors duration-200 cursor-default">System Design</div>
+                  </div>
+                  <div class="flex justify-between m-2 border-t border-gray-100 mt-4">
+                    <div class="flex flex-col font-semibold text-lg p-2 border-r border-gray-200 hover:bg-gray-50 transition-colors duration-200">
+                        <span class="text-gray-600 text-sm">job offer</span>
+                        <div class="font-bold text-xl text-gray-900">
+                            ₹7.5-10LPA
+                        </div>
+                    </div>
+                    <div class="font-semibold p-2 border-r border-gray-200 hover:bg-gray-50 transition-colors duration-200">
+                        <span class="text-gray-600 text-sm">Start Date</span>
+                        <div class="font-bold text-xl text-gray-900">
+                           30th March 2025
+                        </div>
+                    </div>
+                    <div class="font-semibold p-2 border-r border-gray-200 hover:bg-gray-50 transition-colors duration-200">
+                        <span class="text-gray-600 text-sm">#Openings</span>
+                        <div class="font-bold text-xl text-gray-900">
+                               1
+                        </div>
+                    </div>
+
+                    <div class="font-semibold p-2 hover:bg-gray-50 transition-colors duration-200">
+                        <span class="text-gray-600 text-sm">Experince</span>
+                        <div class="font-bold text-xl text-gray-900">
+                           3-5 years
+                        </div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between px-6 py-4 items-center border-t border-gray-100">
+                    <div class="text-blue-600 font-medium space-y-1 text-sm">
+                        <div>
+                            100+ Applicants
+                        </div>
+                        <div>
+                            Apply by 14th April 2025
+                        </div>
+                    </div>
+                    <div class="flex space-x-3">
+                        <button class="px-4 py-2 bg-white text-gray-800 rounded-lg border-2 border-gray-800 font-semibold hover:bg-gray-50 transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-gray-500">View Details</button>
+                  
+                        <button class="px-4 py-2 bg-blue-600 text-white rounded-lg font-semibold shadow-sm hover:bg-blue-700 hover:shadow transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-blue-500">Apply Now</button>
+                    </div>
+                  </div>
+                 
+                </div>
+               
+        
+            </div>
+           
             <!-- Add your job listing content here -->
         </main>
     </div>
+    <script type="module" src="index.js"></script>
+
 </body>
 </html>

@@ -1,0 +1,26 @@
+{
+  "name": "cuvette-boilerplate",
+  "version": "1.0.0",
+  "description": "![thumbnail-tech-bounty](https://github.com/user-attachments/assets/a83c15bc-52b4-4e23-bbb5-95050e7689f9)",
+  "homepage": "https://github.com/sanchitmahajann/cuvette-boilerplate#readme",
+  "bugs": {
+    "url": "https://github.com/sanchitmahajann/cuvette-boilerplate/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sanchitmahajann/cuvette-boilerplate.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "mongoose": "^8.13.2",
+    "path": "^0.12.7"
+  }
+}
